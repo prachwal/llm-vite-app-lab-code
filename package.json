@@ -13,7 +13,9 @@
     "test:run": "vitest run",
     "test:watch": "vitest watch",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "storybook:build": "storybook build --output-dir public/storybook",
+    "ci:full": "bash scripts/ci-full.sh",
+    "docs:build": "npx typedoc --out public/docs src/"
   },
   "dependencies": {
     "@storybook/react": "^9.1.2",

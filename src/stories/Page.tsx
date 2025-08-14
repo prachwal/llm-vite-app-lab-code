@@ -3,6 +3,18 @@ import React from 'react';
 import { Header } from './Header';
 import './page.css';
 
+/**
+ * @public
+ * Props for the Page component.
+ */
+export interface PageProps {
+  user?: User;
+}
+
+/**
+ * @public
+ * Reprezentuje użytkownika na stronie.
+ */
 type User = {
   name: string;
 };

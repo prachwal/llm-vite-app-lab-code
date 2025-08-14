@@ -1,8 +1,16 @@
+/**
+ * @fileoverview Główny komponent aplikacji Vite + React.
+ * @packageDocumentation
+ */
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import viteLogo from './assets/vite.svg'
 import './App.css'
 
+/**
+ * Komponent aplikacji głównej.
+ * Wyświetla logo, licznik oraz linki do Storybook i dokumentacji API.
+ */
 function App() {
   const [count, setCount] = useState(0)
 
@@ -23,6 +31,11 @@ function App() {
         </button>
         <p>
           Edit <code>src/App.tsx</code> and save to test HMR
+        </p>
+        <p>
+          <a href="/storybook/index.html" target="_blank">Storybook</a>
+          {' | '}
+          <a href="/docs/index.html" target="_blank">API Docs</a>
         </p>
       </div>
       <p className="read-the-docs">

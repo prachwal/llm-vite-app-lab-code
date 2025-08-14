@@ -1,12 +1,18 @@
-import React from 'react';
-
 import { Button } from './Button';
 import './header.css';
 
-type User = {
+/**
+ * @public
+ * Reprezentuje użytkownika w nagłówku.
+ */
+export type User = {
   name: string;
 };
 
+/**
+ * @public
+ * Props for the Header component.
+ */
 export interface HeaderProps {
   user?: User;
   onLogin?: () => void;
@@ -14,6 +20,11 @@ export interface HeaderProps {
   onCreateAccount?: () => void;
 }
 
+/**
+ * @public
+ * Komponent nagłówka aplikacji.
+ * Wyświetla przyciski logowania, rejestracji i powitanie użytkownika.
+ */
 export const Header = ({ user, onLogin, onLogout, onCreateAccount }: HeaderProps) => (
   <header>
     <div className="storybook-header">

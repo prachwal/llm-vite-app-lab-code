@@ -1,7 +1,9 @@
-import React from 'react';
-
 import './button.css';
 
+/**
+ * @public
+ * Props for the Button component.
+ */
 export interface ButtonProps {
   /** Is this the principal call to action on the page? */
   primary?: boolean;
@@ -15,7 +17,11 @@ export interface ButtonProps {
   onClick?: () => void;
 }
 
-/** Primary UI component for user interaction */
+
+/**
+ * @public
+ * Primary UI component for user interaction
+ */
 export const Button = ({
   primary = false,
   size = 'medium',

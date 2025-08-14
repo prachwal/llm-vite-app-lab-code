@@ -25,3 +25,6 @@ dist-ssr
 
 *storybook.log
 storybook-static
+public/storybook
+public/docs
+scripts/backups

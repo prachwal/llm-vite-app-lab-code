@@ -1,3 +1,4 @@
+// Usunięto duplikat historii 'App'
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { fn } from 'storybook/test';
@@ -26,6 +27,10 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 // More on writing stories with args: https://storybook.js.org/docs/writing-stories/args
+/**
+ * @public
+ * Przykładowa historia Primary dla Button
+ */
 export const Primary: Story = {
   args: {
     primary: true,
@@ -33,6 +38,10 @@ export const Primary: Story = {
   },
 };
 
+/**
+ * @public
+ * Przykładowa historia Secondary dla Button
+ */
 export const Secondary: Story = {
   args: {
     label: 'Button',
@@ -53,6 +62,10 @@ export const Small: Story = {
   },
 };
 
+/**
+ * @public
+ * Przykładowa historia App dla Button
+ */
 export const App: Story = {
   args: {
     primary: false,

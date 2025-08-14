@@ -16,9 +16,17 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
+/**
+ * @public
+ * Przykładowa historia LoggedOut dla Page
+ */
 export const LoggedOut: Story = {};
 
 // More on component testing: https://storybook.js.org/docs/writing-tests/interaction-testing
+/**
+ * @public
+ * Przykładowa historia LoggedIn dla Page
+ */
 export const LoggedIn: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);

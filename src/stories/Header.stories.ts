@@ -23,6 +23,10 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
+/**
+ * @public
+ * Przykładowa historia LoggedIn dla Header
+ */
 export const LoggedIn: Story = {
   args: {
     user: {
@@ -31,4 +35,8 @@ export const LoggedIn: Story = {
   },
 };
 
+/**
+ * @public
+ * Przykładowa historia LoggedOut dla Header
+ */
 export const LoggedOut: Story = {};
